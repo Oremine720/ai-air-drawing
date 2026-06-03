@@ -1,0 +1,9 @@
+# AI Sanal Ressam - Python bağımlılıkları
+# Python 3.12+ önerilir
+
+# Not: Yeni MediaPipe Tasks API'si (HandLandmarker) kullanılır;
+# eski sürümlerdeki mp.solutions API'sine bağımlılık yoktur.
+opencv-python>=4.9.0
+mediapipe>=0.10.18
+numpy>=1.26.0
+Pillow>=10.0.0

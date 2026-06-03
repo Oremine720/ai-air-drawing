@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Otomatik indirilen MediaPipe modeli (ilk çalıştırmada iner)
+assets/hand_landmarker.task
+
+# Kaydedilen çizimler (örnekler hariç tutulabilir)
+drawings/*.png
+drawings/*.jpg
+!drawings/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
